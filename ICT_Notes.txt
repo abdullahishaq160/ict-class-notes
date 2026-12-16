@@ -1,0 +1,11 @@
+ICT Class Notes
+
+1. Cloud Computing: Using servers on the internet to store data and run programs
+   instead of depending only on my own computer.
+   Example: Watching a video on YouTube, which streams from remote servers.
+2. Cloud Storage: Saving files on a remote online server so I can open them from
+   any device that has an internet connection.
+   Example: Google Photos backing up my phone pictures automatically.
+3. Version Control: A system that records every change made to a file, so older
+   versions can be viewed or restored later.
+   Example: Version history in Google Docs, where I can restore an older draft.
